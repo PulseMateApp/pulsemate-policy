@@ -48,6 +48,4 @@ We may update this Privacy Policy from time to time. When we do, we will post th
 ## 9. Contact Us
 If you have questions about this Privacy Policy, please contact us at:
 
-Email: support@example.com
-
-Please replace “support@example.com” with your official support email before publishing the policy URL.
+Email: hello@softedgehq.com
